@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>باغ رستوران گلستان | گلپایگان</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -44,61 +41,6 @@
         radial-gradient(circle at 90% 70%, rgba(40,88,61,.1), transparent 30%);
       color: var(--text);
       min-height: 100vh;
-    }
-
-    /* ================= LOADER (کاملاً CSS) ================= */
-
-    .loader {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      background: var(--green-dark);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: opacity .7s ease, visibility .7s ease;
-    }
-
-    .loader.hide {
-      opacity: 0;
-      visibility: hidden;
-    }
-
-    .loader-content {
-      text-align: center;
-      color: white;
-      padding: 25px;
-    }
-
-    .loader-logo {
-      width: 90px;
-      height: 90px;
-      border: 2px solid rgba(255,255,255,.5);
-      border-radius: 50%;
-      margin: 0 auto 25px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 40px;
-      animation: pulse 1.7s infinite;
-    }
-
-    .loader h2 {
-      font-family: "Amiri", serif;
-      font-size: clamp(25px, 5vw, 40px);
-      margin-bottom: 8px;
-    }
-
-    .loader p {
-      color: #ead9b9;
-      font-size: 14px;
-    }
-
-    @keyframes pulse {
-      50% {
-        transform: scale(1.08);
-        opacity: .7;
-      }
     }
 
     /* ================= HERO ================= */
@@ -464,19 +406,25 @@
     @media (min-width: 900px) {
       .items { grid-template-columns: repeat(3, 1fr); }
     }
+
+/* Golestan menu editorial refresh */
+body{background:#f7f3e9;color:#23372b;font-family:Tahoma,Arial,sans-serif}
+.hero{min-height:0;padding-block:clamp(1.05rem,3vw,2.4rem);background:radial-gradient(ellipse at 18% 0%,#3b5f40 0%,transparent 51%),linear-gradient(145deg,#173e2b,#102d20)}
+.hero h1{font-family:Tahoma,Arial,sans-serif;font-size:clamp(1.95rem,6.6vw,4rem);line-height:1.55;text-wrap:balance}.hero-subtitle{color:#f3e8cc}.hero-badge{max-inline-size:100%;white-space:normal;line-height:1.7}.hero-symbol{width:63px;height:63px;font-size:30px;margin-bottom:12px}
+.category-wrapper{background:#fffaf0;border-block-end:1px solid #e6d8bc;box-shadow:0 6px 21px #173e2b0d;backdrop-filter:none}.categories{gap:8px;scroll-padding-inline:12px;padding-block:10px}.category-btn{min-height:44px;background:#fffdfa;color:#274533;border-color:#e6d8bc}.category-btn.active{background:#173e2b;color:#fff;box-shadow:none;transform:none}.category-btn:not(.active):hover{background:#e8f0e5;color:#173e2b;transform:none}
+.menu{padding:clamp(18px,4vw,48px) clamp(10px,3vw,26px) 65px}.section-title{margin-block-end:clamp(18px,4vw,36px)}.section-title .icon{font-size:clamp(25px,4vw,37px)}.section-title p{color:#5d6457}.items{gap:clamp(10px,2.4vw,24px)}
+.item{min-width:0;background:#fffdf8;border:1px solid #e9dfca;border-radius:20px;box-shadow:0 6px 18px #213b2d0b;padding-block-end:12px}.item::before{display:none}.item-img-wrapper{height:auto;aspect-ratio:5/4;background:#e8dfcb}.item-img{display:block;position:absolute;inset:0}.item-body{padding:12px 15px 0;gap:6px}.item-name{font-size:clamp(.97rem,2.2vw,1.1rem);line-height:1.65;overflow-wrap:anywhere}.item-description{font-size:.87rem;line-height:1.7;color:#565e51}.price{border:0;border-block-start:1px solid #eee4d0;color:#694329;font-size:.81rem;padding-block-start:8px}.item:hover{box-shadow:0 12px 24px #213b2d18}
+a:focus-visible,button:focus-visible{outline:2px solid #af7526;outline-offset:3px}.photo-note{font-size:.8rem;line-height:1.8;color:#5d6457;text-align:center;margin:0 auto 1rem}
+.item-image-note{display:grid;place-items:center;align-content:center;gap:5px;text-align:center;padding:8px;color:#434f3c;background:linear-gradient(150deg,#eee7d6,#f6efdf);font-size:.72rem;line-height:1.6}.item-image-note .item-placeholder{position:static;width:min(42%,66px);height:auto;opacity:.65}
+@media (max-width:899px){.items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.hero-contact{gap:7px}.items{gap:8px}.item{border-radius:14px}.item-body{padding:9px 8px 0}.item-name{font-size:.88rem}.price{font-size:.74rem;line-height:1.6}}
+@media (hover:none){.item:hover,.item:hover .item-img{transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.category{animation:none}.item,.item-img,.category-btn{transition:none}}
+
   </style>
 </head>
 
 <body>
-
-  <!-- LOADER (بدون عکس، کاملاً CSS) -->
-  <div class="loader" id="loader">
-    <div class="loader-content">
-      <div class="loader-logo">🌿</div>
-      <h2>به باغ رستوران گلستان خوش آمدید</h2>
-      <p>طعم خوب، در فضای دلنشین باغ</p>
-    </div>
-  </div>
 
   <!-- HERO HEADER -->
   <header class="hero">
@@ -497,19 +445,20 @@
 
   <!-- CATEGORY NAVIGATION -->
   <div class="category-wrapper">
-    <nav class="categories">
-      <button class="category-btn active" data-category="fastfood">🍕 فست‌فود</button>
-      <button class="category-btn" data-category="food">🍢 غذا و کباب‌ها</button>
-      <button class="category-btn" data-category="hookah">💨 قلیان اسپیشیال (۲۷۰)</button>
-      <button class="category-btn" data-category="wooden-hookah">🪵 قلیان چوبی (۱۷۰)</button>
-      <button class="category-btn" data-category="hot">☕ نوشیدنی گرم</button>
-      <button class="category-btn" data-category="cold">🥤 نوشیدنی سرد</button>
-      <button class="category-btn" data-category="dessert">🍰 دسر و تنقلات</button>
+    <nav class="categories" aria-label="دسته‌بندی منو">
+      <button class="category-btn active" data-category="fastfood" type="button" aria-pressed="true">🍕 فست‌فود</button>
+      <button class="category-btn" data-category="food" type="button" aria-pressed="false">🍢 غذا و کباب‌ها</button>
+      <button class="category-btn" data-category="hookah" type="button" aria-pressed="false">💨 قلیان اسپیشیال (۲۷۰)</button>
+      <button class="category-btn" data-category="wooden-hookah" type="button" aria-pressed="false">🪵 قلیان چوبی (۱۷۰)</button>
+      <button class="category-btn" data-category="hot" type="button" aria-pressed="false">☕ نوشیدنی گرم</button>
+      <button class="category-btn" data-category="cold" type="button" aria-pressed="false">🥤 نوشیدنی سرد</button>
+      <button class="category-btn" data-category="dessert" type="button" aria-pressed="false">🍰 دسر و تنقلات</button>
     </nav>
   </div>
 
   <!-- MAIN MENU CONTENT -->
   <main class="menu">
+    <p class="photo-note">تصاویر منو نمونه‌ای از نوع غذا هستند و ممکن است با ظاهر سرو رستوران فرق داشته باشند.</p>
 
     <!-- فست فود -->
     <section class="category active" id="fastfood">
@@ -521,55 +470,55 @@
       </div>
       <div class="items">
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Pizza.jpg" alt="پیتزا مخصوص"></div>
+          <div class="item-img-wrapper item-image-note"><span>عکس این آیتم هنوز ثبت نشده</span></div>
           <div class="item-body"><div class="item-name">پیتزا مخصوص گلستان</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Pizza.jpg" alt="پیتزا مخلوط"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/02.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ پیتزا مخلوط"></div>
           <div class="item-body"><div class="item-name">پیتزا مخلوط</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Pizza.jpg" alt="پیتزا قارچ و گوشت"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/03.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ پیتزا قارچ و گوشت"></div>
           <div class="item-body"><div class="item-name">پیتزا قارچ و گوشت</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Pizza.jpg" alt="پیتزا قارچ و مرغ"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/04.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ پیتزا قارچ و مرغ"></div>
           <div class="item-body"><div class="item-name">پیتزا قارچ و مرغ</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Sandwich%20%26%20an%20Iced%20Tea.jpg" alt="اسنک"></div>
+          <div class="item-img-wrapper item-image-note"><span>عکس این آیتم هنوز ثبت نشده</span></div>
           <div class="item-body"><div class="item-name">اسنک تنوری مخصوص گلستان</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Sandwich%20%26%20an%20Iced%20Tea.jpg" alt="اسنک"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/06.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ اسنک تنوری مخلوط"></div>
           <div class="item-body"><div class="item-name">اسنک تنوری مخلوط</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Sandwich%20%26%20an%20Iced%20Tea.jpg" alt="اسنک"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/07.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ اسنک مرغ"></div>
           <div class="item-body"><div class="item-name">اسنک مرغ</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Hamburger%20%289%29.jpg" alt="همبرگر"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/08.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ همبرگر"></div>
           <div class="item-body"><div class="item-name">همبرگر</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://img-global.cpcdn.com/recipes/284c592491af470c/680x781cq80/%D8%B3%DB%8C%D8%A8-%D8%B2%D9%85%DB%8C%D9%86%DB%8C-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%87-%D9%88-%D9%82%D8%A7%D8%B1%DA%86-%D9%88-%D9%BE%D9%86%DB%8C%D8%B1-%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%A7%D8%B5%D9%84%DB%8C-%D8%B9%DA%A9%D8%B3.jpg" alt="سیب زمینی تنوری"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/09.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ سیب‌زمینی تنوری با قارچ و پنیر"></div>
           <div class="item-body"><div class="item-name">سیب‌زمینی تنوری با قارچ و پنیر</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://img-global.cpcdn.com/recipes/8bccfa6b3c6ed0d2/680x781cq80/%D9%87%D8%A7%D8%AA-%DA%86%DB%8C%D9%BE%D8%B3-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%A7%D8%B5%D9%84%DB%8C-%D8%B9%DA%A9%D8%B3.jpg" alt="هات چیپس"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/10.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ هات چیپس تنوری"></div>
           <div class="item-body"><div class="item-name">هات چیپس تنوری</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/French%20fries.jpg" alt="سیب زمینی سرخ کرده"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/11.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ سیب‌زمینی سرخ‌کرده معمولی"></div>
           <div class="item-body"><div class="item-name">سیب‌زمینی سرخ‌کرده معمولی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://d1yfn1dfres2va.cloudfront.net/012/f3/c1/f3c1aba8d84457ee6515180326611226_640m.jpg" alt="قارچ کبابی"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/12.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ قارچ کبابی"></div>
           <div class="item-body"><div class="item-name">قارچ کبابی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
         <div class="item">
-          <div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Corn_on_the_cob.jpg" alt="بلال کبابی"></div>
+          <div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/13.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ بلال کبابی"></div>
           <div class="item-body"><div class="item-name">بلال کبابی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div>
         </div>
       </div>
@@ -584,20 +533,20 @@
         <div class="gold-line"></div>
       </div>
       <div class="items">
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Koobideh_DSC0005.jpg" alt="کباب کوبیده"></div><div class="item-body"><div class="item-name">خوراک کباب دو سیخ</div><div class="item-description">دو سیخ، ۱۷۵ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://d1w7312wesee68.cloudfront.net/g79a-vYmG7JCJAoul3uHRjkmuP7GMN7HKNxEvIZ_t1w/resize%3Afit%3A720%3A720/plain/s3%3A/toasttab/restaurants/restaurant-149458000000000000/menu/items/1/item-600000032336758111_1762627847.jpg" alt="کباب کوبیده تک سیخ"></div><div class="item-body"><div class="item-name">خوراک کباب کوبیده تک‌سیخ</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://s3.amazonaws.com/bala.static/links/db15ad69-da04-42a9-a5b1-e48e01de161e.jpeg" alt="خوراک میکس کباب"></div><div class="item-body"><div class="item-name">خوراک میکس</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://s3.amazonaws.com/bala.static/links/db15ad69-da04-42a9-a5b1-e48e01de161e.jpeg" alt="خوراک میکس کباب"></div><div class="item-body"><div class="item-name">خوراک جوجه</div><div class="item-description">۲۵۰ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://img-global.cpcdn.com/steps/66b42b62c4bb0760/400x400cq80/photo.jpg" alt="خوراک جوجه ترش"></div><div class="item-body"><div class="item-name">خوراک جوجه ترش</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://img-global.cpcdn.com/steps/66b42b62c4bb0760/400x400cq80/photo.jpg" alt="خوراک جوجه ترش"></div><div class="item-body"><div class="item-name">چنجه مخصوص گلستان</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://img-global.cpcdn.com/recipes/975772d142b7d3b2/680x482cq70/%DA%A9%D8%AA%D9%81-%D9%88-%D8%A8%D8%A7%D9%84-%DA%A9%D8%A8%D8%A7%D8%A8%DB%8C-%DA%86%DB%8C%D9%BE%D8%B3%DB%8C-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%A7%D8%B5%D9%84%DB%8C-%D8%B9%DA%A9%D8%B3.jpg" alt="کتف و بال کبابی"></div><div class="item-body"><div class="item-name">کتف و بال کبابی</div><div class="item-description">۳۵۰ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://cdn.mahdoode.com/hr/ffnk/%D8%AC%DA%AF%D8%B1%DA%A9%DB%8C-%DA%A9%D8%A8%D8%A7%D8%A8%DB%8C-%D8%B4%D8%A7%D8%B7%D8%B1-%D9%85%DB%8C%D8%B1%D8%B2%D8%A7-o8dm.webp" alt="جگر گوسفندی کبابی"></div><div class="item-body"><div class="item-name">جگر گوسفندی</div><div class="item-description">۴۵ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://img-global.cpcdn.com/recipes/fd426356b8d0b1a8/680x781cq80/%D8%AF%D9%84-%D9%88-%D8%AC%DA%AF%D8%B1-%DA%A9%D8%A8%D8%A7%D8%A8%DB%8C-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%A7%D8%B5%D9%84%DB%8C-%D8%B9%DA%A9%D8%B3.jpg" alt="دل گوسفندی و دنبه"></div><div class="item-body"><div class="item-name">دل گوسفندی</div><div class="item-description">۴۵ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kidneys.jpg" alt="قلوه گوسفندی"></div><div class="item-body"><div class="item-name">قلوه گوسفندی</div><div class="item-description">۴۰ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://img-global.cpcdn.com/recipes/fd426356b8d0b1a8/680x781cq80/%D8%AF%D9%84-%D9%88-%D8%AC%DA%AF%D8%B1-%DA%A9%D8%A8%D8%A7%D8%A8%DB%8C-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%A7%D8%B5%D9%84%DB%8C-%D8%B9%DA%A9%D8%B3.jpg" alt="دنبه گوسفندی"></div><div class="item-body"><div class="item-name">دنبه گوسفندی</div><div class="item-description">۴۵ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Kashk%20e%20Baademjaan.jpg" alt="کشک بادمجان"></div><div class="item-body"><div class="item-name">کشک بادمجان</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://yaldamedtour.com/images/content-image/2023/04/2810-1681824496-chelo.jpg" alt="چلو ساده ایرانی"></div><div class="item-body"><div class="item-name">چلو ساده ایرانی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://zarparoon.ir/recipes/%D8%A7%D9%85%D9%84%D8%AA-%DA%AF%D9%88%D8%AC%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D9%88-%D8%B1%D8%A8/featured.webp" alt="املت معمولی"></div><div class="item-body"><div class="item-name">املت معمولی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/14.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ خوراک کباب دو سیخ"></div><div class="item-body"><div class="item-name">خوراک کباب دو سیخ</div><div class="item-description">دو سیخ، ۱۷۵ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/15.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ خوراک کباب کوبیده تک‌سیخ"></div><div class="item-body"><div class="item-name">خوراک کباب کوبیده تک‌سیخ</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این آیتم هنوز ثبت نشده</span></div><div class="item-body"><div class="item-name">خوراک میکس</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/17.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ خوراک جوجه"></div><div class="item-body"><div class="item-name">خوراک جوجه</div><div class="item-description">۲۵۰ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/18.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ خوراک جوجه ترش"></div><div class="item-body"><div class="item-name">خوراک جوجه ترش</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/19.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ چنجه مخصوص گلستان"></div><div class="item-body"><div class="item-name">چنجه مخصوص گلستان</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/20.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ کتف و بال کبابی"></div><div class="item-body"><div class="item-name">کتف و بال کبابی</div><div class="item-description">۳۵۰ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/21.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ جگر گوسفندی"></div><div class="item-body"><div class="item-name">جگر گوسفندی</div><div class="item-description">۴۵ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/22.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ دل گوسفندی"></div><div class="item-body"><div class="item-name">دل گوسفندی</div><div class="item-description">۴۵ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/23.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ قلوه گوسفندی"></div><div class="item-body"><div class="item-name">قلوه گوسفندی</div><div class="item-description">۴۰ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/24.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ دنبه گوسفندی"></div><div class="item-body"><div class="item-name">دنبه گوسفندی</div><div class="item-description">۴۵ گرم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/25.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ کشک بادمجان"></div><div class="item-body"><div class="item-name">کشک بادمجان</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/26.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ چلو ساده ایرانی"></div><div class="item-body"><div class="item-name">چلو ساده ایرانی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/27.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ املت معمولی"></div><div class="item-body"><div class="item-name">املت معمولی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
       </div>
     </section>
 
@@ -610,31 +559,31 @@
         <div class="gold-line"></div>
       </div>
       <div class="items">
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان نعنا</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان بلوبری</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان موهیتو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان هندوانه نعنا</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان دو سیب آلبالو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان دو سیب یخ</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان دو سیب شلیل</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان دو سیب</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان هندوانه یخ</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان پرتقال خامه</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان انگور یخ</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان پرتقال نعنا</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان تمشک بستنی</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان آدامس دارچین</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان آدامس نعنا</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان شب‌های اربیل</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان شب‌های مسکو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان شیخ مانی</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان حریم سلطان</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان شراب</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان کاپوچینو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان قهوه</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان لیدی</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان شهریار</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="special-hookah.jpg" alt="قلیان اسپیشیال"></div><div class="item-body"><div class="item-name">قلیان لاو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان نعنا</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان بلوبری</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان موهیتو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان هندوانه نعنا</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان دو سیب آلبالو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان دو سیب یخ</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان دو سیب شلیل</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان دو سیب</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان هندوانه یخ</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان پرتقال خامه</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان انگور یخ</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان پرتقال نعنا</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان تمشک بستنی</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان آدامس دارچین</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان آدامس نعنا</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان شب‌های اربیل</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان شب‌های مسکو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان شیخ مانی</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان حریم سلطان</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان شراب</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان کاپوچینو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان قهوه</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان لیدی</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان شهریار</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان لاو</div><div class="price">۲۷۰,۰۰۰ تومان</div></div></div>
       </div>
     </section>
 
@@ -647,11 +596,11 @@
         <div class="gold-line"></div>
       </div>
       <div class="items">
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="wooden-hookah.jpg" alt="قلیان چوبی"></div><div class="item-body"><div class="item-name">قلیان چوبی دو سیب</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="wooden-hookah.jpg" alt="قلیان چوبی"></div><div class="item-body"><div class="item-name">قلیان چوبی دوسیب آلبالو</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="wooden-hookah.jpg" alt="قلیان چوبی"></div><div class="item-body"><div class="item-name">قلیان چوبی آدامس نعنا</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="wooden-hookah.jpg" alt="قلیان چوبی"></div><div class="item-body"><div class="item-name">قلیان چوبی آلبالو</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="wooden-hookah.jpg" alt="قلیان چوبی"></div><div class="item-body"><div class="item-name">قلیان چوبی پرتقال نعنا</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان چوبی دو سیب</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان چوبی دوسیب آلبالو</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان چوبی آدامس نعنا</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان چوبی آلبالو</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><span>عکس این طعم ثبت نشده</span></div><div class="item-body"><div class="item-name">قلیان چوبی پرتقال نعنا</div><div class="price">۱۷۰,۰۰۰ تومان</div></div></div>
       </div>
     </section>
 
@@ -664,11 +613,11 @@
         <div class="gold-line"></div>
       </div>
       <div class="items">
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Tea_in_cup.jpg" alt="چای فلاکسی"></div><div class="item-body"><div class="item-name">چای فلاکسی</div><div class="item-description">۴ نفره</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Charcoal_samovar_for_Yalda_Nights.jpg" alt="سماور ذغالی"></div><div class="item-body"><div class="item-name">سماور ذغالی</div><div class="item-description">۸ نفره</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://img.rowhanisaffron.com/20260303114238/218-800x800.webp" alt="چای زعفران"></div><div class="item-body"><div class="item-name">چای زعفران</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Espresso%20coffee%20%28France%29.jpg" alt="اسپرسو"></div><div class="item-body"><div class="item-name">اسپرسو تک</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Espresso%20coffee%20%28France%29.jpg" alt="اسپرسو دوبل"></div><div class="item-body"><div class="item-name">اسپرسو دوبل</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper item-image-note"><img class="item-img item-placeholder" src="images/tea.svg" width="350" height="280" loading="lazy" decoding="async" alt=""><span>عکس این آیتم هنوز ثبت نشده</span></div><div class="item-body"><div class="item-name">چای فلاکسی</div><div class="item-description">۴ نفره</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/29.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ سماور ذغالی"></div><div class="item-body"><div class="item-name">سماور ذغالی</div><div class="item-description">۸ نفره</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/30.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ چای زعفران"></div><div class="item-body"><div class="item-name">چای زعفران</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/31.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ اسپرسو تک"></div><div class="item-body"><div class="item-name">اسپرسو تک</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/32.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ اسپرسو دوبل"></div><div class="item-body"><div class="item-name">اسپرسو دوبل</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
       </div>
     </section>
 
@@ -681,17 +630,17 @@
         <div class="gold-line"></div>
       </div>
       <div class="items">
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://pizzabell.ir/images/products/p_22.jpg" alt="نوشابه قوطی کوکاکولا"></div><div class="item-body"><div class="item-name">نوشابه قوطی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Cola%20drinks.jpg" alt="نوشابه"></div><div class="item-body"><div class="item-name">نوشابه شیشه‌ای</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Cola%20drinks.jpg" alt="نوشابه"></div><div class="item-body"><div class="item-name">نوشابه بطری</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Cola%20drinks.jpg" alt="نوشابه"></div><div class="item-body"><div class="item-name">نوشابه خانواده</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://www.highshop.ir/images/items/L11208.gif" alt="دلستر ایرانی"></div><div class="item-body"><div class="item-name">دلستر</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://www.highshop.ir/images/items/L7858.gif" alt="آبمیوه"></div><div class="item-body"><div class="item-name">آبمیوه</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://www.highshop.ir/images/items/L7882.gif" alt="لیموناد شیشه‌ای"></div><div class="item-body"><div class="item-name">لیموناد شیشه‌ای</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://shamscola.com/wp-content/uploads/2024/01/Beat-Energy-drink-Green-250-ML-450x621.jpeg" alt="نوشیدنی انرژی‌زا"></div><div class="item-body"><div class="item-name">نوشیدنی انرژی‌زا</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Sprite%20cans.jpg" alt="اسپریت قوطی"></div><div class="item-body"><div class="item-name">اسپریت</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Doogh%20in%20Ankara.jpg" alt="دوغ"></div><div class="item-body"><div class="item-name">دوغ خانواده محلی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Doogh%20in%20Ankara.jpg" alt="دوغ"></div><div class="item-body"><div class="item-name">دوغ کوچک محلی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/33.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ نوشابه قوطی"></div><div class="item-body"><div class="item-name">نوشابه قوطی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/34.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ نوشابه شیشه‌ای"></div><div class="item-body"><div class="item-name">نوشابه شیشه‌ای</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/35.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ نوشابه بطری"></div><div class="item-body"><div class="item-name">نوشابه بطری</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/36.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ نوشابه خانواده"></div><div class="item-body"><div class="item-name">نوشابه خانواده</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/37.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ دلستر"></div><div class="item-body"><div class="item-name">دلستر</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/38.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ آبمیوه"></div><div class="item-body"><div class="item-name">آبمیوه</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/39.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ لیموناد شیشه‌ای"></div><div class="item-body"><div class="item-name">لیموناد شیشه‌ای</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/40.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ نوشیدنی انرژی‌زا"></div><div class="item-body"><div class="item-name">نوشیدنی انرژی‌زا</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/41.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ اسپریت"></div><div class="item-body"><div class="item-name">اسپریت</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/42.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ دوغ خانواده محلی"></div><div class="item-body"><div class="item-name">دوغ خانواده محلی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/43.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ دوغ کوچک محلی"></div><div class="item-body"><div class="item-name">دوغ کوچک محلی</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
       </div>
     </section>
 
@@ -704,12 +653,12 @@
         <div class="gold-line"></div>
       </div>
       <div class="items">
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://setare.com/files/fa/news/1397/6/10/180643_411.jpg" alt="کیک خانگی"></div><div class="item-body"><div class="item-name">کیک خانگی (پویچ گردو)</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Baklava%2C_Iranian_Style.jpg" alt="انواع کیک‌ها"></div><div class="item-body"><div class="item-name">انواع کیک‌ها</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://saffronandherbs.com/wp-content/uploads/2021/11/Omelette-Irani-500x500.jpg?crop=1" alt="پفک"></div><div class="item-body"><div class="item-name">انواع پفک</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20bowl%20of%20snacks.jpg" alt="چیپس"></div><div class="item-body"><div class="item-name">چیپس با تنوع طعم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://cdn.tezolmarket.com/media/products/large/12914146_5065.jpg" alt="ماست شرکتی کاله"></div><div class="item-body"><div class="item-name">ماست</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
-        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/A%20bowl%20of%20snacks.jpg" alt="زیتون"></div><div class="item-body"><div class="item-name">زیتون</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/44.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ کیک خانگی (پویچ گردو)"></div><div class="item-body"><div class="item-name">کیک خانگی (پویچ گردو)</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/45.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ انواع کیک‌ها"></div><div class="item-body"><div class="item-name">انواع کیک‌ها</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/46.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ انواع پفک"></div><div class="item-body"><div class="item-name">انواع پفک</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/47.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ چیپس با تنوع طعم"></div><div class="item-body"><div class="item-name">چیپس با تنوع طعم</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/48.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ ماست"></div><div class="item-body"><div class="item-name">ماست</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
+        <div class="item"><div class="item-img-wrapper"><img class="item-img" src="images/menu-v2/49.webp" width="350" height="280" loading="lazy" decoding="async" alt="تصویر نمونهٔ زیتون"></div><div class="item-body"><div class="item-name">زیتون</div><div class="price">برای قیمت به صندوق مراجعه کنید</div></div></div>
       </div>
     </section>
 
@@ -730,13 +679,6 @@
   </footer>
 
   <script>
-    // LOADER DISMISSAL
-    window.addEventListener("load", () => {
-      setTimeout(() => {
-        document.getElementById("loader").classList.add("hide");
-      }, 2000); // 2 ثانیه نمایش لودر
-    });
-
     // FALLBACK IMAGE GENERATOR FOR SLOW INTERNET
     const fallbackImage = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300"><rect width="400" height="300" fill="%2328583d"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="48" fill="%23c59b5c">🌿</text></svg>';
 
@@ -757,10 +699,13 @@
       button.addEventListener("click", () => {
         const target = button.dataset.category;
 
-        buttons.forEach(btn => btn.classList.remove("active"));
+        buttons.forEach(btn => {
+          const selected = btn === button;
+          btn.classList.toggle("active", selected);
+          btn.setAttribute("aria-pressed", String(selected));
+        });
         sections.forEach(section => section.classList.remove("active"));
 
-        button.classList.add("active");
         const targetSection = document.getElementById(target);
         if (targetSection) {
           targetSection.classList.add("active");
@@ -768,7 +713,7 @@
 
         window.scrollTo({
           top: document.querySelector(".category-wrapper").offsetTop,
-          behavior: "smooth"
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"
         });
       });
     });
